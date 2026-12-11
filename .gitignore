@@ -13,3 +13,6 @@
 *.class
 *.log
 .cxx/
+*.jks
+*.keystore
+keystore.properties
