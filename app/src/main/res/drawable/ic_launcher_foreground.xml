@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist contact badge + sweep spark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,32c-6.63,0 -12,5.37 -12,12s5.37,12 12,12 12,-5.37 12,-12 -5.37,-12 -12,-12zM54,60c-9.94,0 -20,4.98 -20,11v5h40v-5c0,-6.02 -10.06,-11 -20,-11z" />
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M73,31l2.5,5.5l5.5,2.5l-5.5,2.5l-2.5,5.5l-2.5,-5.5l-5.5,-2.5l5.5,-2.5z" />
+</vector>
