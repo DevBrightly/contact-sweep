@@ -514,8 +514,13 @@ private fun ContactDashboard(
                             .padding(28.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {
+                        val isEmptyDevice = summary.totalContactsWithPhones == 0
                         Icon(
-                            imageVector = Icons.Default.CheckCircle,
+                            imageVector = if (isEmptyDevice) {
+                                Icons.Default.Contacts
+                            } else {
+                                Icons.Default.CheckCircle
+                            },
                             contentDescription = null,
                             tint = MaterialTheme.colorScheme.primary,
                             modifier = Modifier.size(42.dp),
@@ -524,6 +529,7 @@ private fun ContactDashboard(
                         Text(
                             text = when {
                                 searchQuery.isNotBlank() -> "No contacts match \"$searchQuery\""
+                                isEmptyDevice -> "No contacts with phone numbers found"
                                 activeFilter == ContactFilter.NOT_ON_WHATSAPP ->
                                     "Every phone contact is synced on WhatsApp"
                                 else -> "No contacts in this filter"
